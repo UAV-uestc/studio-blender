@@ -86,7 +86,7 @@ class DroneAnimCaptureVideoViewOperator(Operator):
 
 class DroneAnimSelectVideoTargetsOperator(Operator):
     bl_idname = "drones_anim.select_led_video_targets"
-    bl_label = "选择影响无人机"
+    bl_label = "选中投影范围内的无人机"
     bl_description = "选中当前视频灯效影响范围内可选择的无人机"
     bl_options = {"REGISTER", "UNDO"}
 

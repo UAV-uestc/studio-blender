@@ -111,21 +111,23 @@ class DroneAnimLightEffectsPanel(Panel):
         box.prop(effect, "fade_in_duration", text="淡入帧数")
         box.prop(effect, "fade_out_duration", text="淡出帧数")
         box = layout.box()
-        box.prop(effect, "type", text="颜色来源")
         if effect.type == "VIDEO":
+            box.label(text="颜色来源：视频投影")
             video_controls(box, effect)
-        elif effect.type == "FUNCTION":
-            function_controls(box, effect, "color_function")
         else:
-            if effect.texture is not None:
-                if effect.type == "COLOR_RAMP":
-                    box.template_color_ramp(effect.texture, "color_ramp", expand=True)
-                else:
-                    box.template_ID(effect.texture, "image", open="image.open")
-                    box.operator("drones_anim.refresh_light_images", icon="FILE_REFRESH")
-            output_controls(box, effect)
-            if effect.type == "IMAGE":
-                output_controls(box, effect, y=True)
+            box.prop(effect, "procedural_type", text="颜色来源")
+            if effect.type == "FUNCTION":
+                function_controls(box, effect, "color_function")
+            else:
+                if effect.texture is not None:
+                    if effect.type == "COLOR_RAMP":
+                        box.template_color_ramp(effect.texture, "color_ramp", expand=True)
+                    else:
+                        box.template_ID(effect.texture, "image", open="image.open")
+                        box.operator("drones_anim.refresh_light_images", icon="FILE_REFRESH")
+                output_controls(box, effect)
+                if effect.type == "IMAGE":
+                    output_controls(box, effect, y=True)
         box = layout.box()
         box.prop(effect, "target", text="空间目标")
         if effect.target != "ALL" or effect.output == "DISTANCE" or effect.output_y == "DISTANCE":

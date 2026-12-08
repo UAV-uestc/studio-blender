@@ -10,10 +10,27 @@ from .io import export_file, import_file
 from .runtime import invalidate, trust_store, update_scene
 
 FUNCTION_SLOTS = (
-    ("color_function", "颜色函数", ""),
-    ("output_function", "X 输出函数", ""),
-    ("output_function_y", "Y 输出函数", ""),
+    ("color_function", "颜色函数", "设置直接计算颜色的函数"),
+    ("output_function", "X 输出函数", "设置计算水平采样位置的函数"),
+    ("output_function_y", "Y 输出函数", "设置计算垂直采样位置的函数"),
 )
+
+STACK_DESCRIPTIONS = {
+    "ADD": "在列表顶部添加普通灯效，起始帧设为当前帧",
+    "ADD_VIDEO": "在列表顶部添加视频灯效，起始帧设为当前帧",
+    "REMOVE": "删除当前选中的灯效",
+    "DUPLICATE": "复制当前选中的灯效",
+    "UP": "将当前灯效上移，提高其叠加优先级",
+    "DOWN": "将当前灯效下移，降低其叠加优先级",
+    "START": "将当前灯效的起始帧设为当前帧",
+    "END": "将当前灯效的结束帧设为当前帧",
+}
+
+FUNCTION_DESCRIPTIONS = {
+    "DISCOVER": "列出 Python 文件中的顶层函数，不执行文件",
+    "APPROVE": "批准当前会话执行此 Python 文件；批准的代码拥有完整 Blender 权限",
+    "REVOKE": "撤销此 Python 文件在当前会话中的执行许可",
+}
 
 
 def refresh(scene, *, images=False):
@@ -41,13 +58,23 @@ class DroneAnimLightEffectsHelpOperator(Operator):
 class DroneAnimLightStackOperator(Operator):
     bl_idname = "drones_anim.light_effect_stack"
     bl_label = "编辑灯光效果"
+    bl_description = "添加、删除、复制或调整灯效"
     bl_options = {"REGISTER", "UNDO"}
 
-    action: EnumProperty(items=(
-        ("ADD", "添加灯效", ""), ("ADD_VIDEO", "视频灯效", ""), ("REMOVE", "删除", ""),
-        ("DUPLICATE", "复制", ""), ("UP", "上移", ""), ("DOWN", "下移", ""),
-        ("START", "起始设为当前帧", ""), ("END", "结束设为当前帧", ""),
+    action: EnumProperty(name="操作", description="选择要执行的灯效操作", items=(
+        ("ADD", "添加灯效", STACK_DESCRIPTIONS["ADD"]),
+        ("ADD_VIDEO", "视频灯效", STACK_DESCRIPTIONS["ADD_VIDEO"]),
+        ("REMOVE", "删除", STACK_DESCRIPTIONS["REMOVE"]),
+        ("DUPLICATE", "复制", STACK_DESCRIPTIONS["DUPLICATE"]),
+        ("UP", "上移", STACK_DESCRIPTIONS["UP"]),
+        ("DOWN", "下移", STACK_DESCRIPTIONS["DOWN"]),
+        ("START", "起始设为当前帧", STACK_DESCRIPTIONS["START"]),
+        ("END", "结束设为当前帧", STACK_DESCRIPTIONS["END"]),
     ))
+
+    @classmethod
+    def description(cls, context, properties):
+        return STACK_DESCRIPTIONS.get(properties.action, cls.bl_description)
 
     @classmethod
     def poll(cls, context):
@@ -90,11 +117,16 @@ class DroneAnimLightFunctionOperator(Operator):
     bl_label = "自定义函数文件"
     bl_description = "列出函数不执行文件；批准后 Python 拥有完整 Blender 权限"
 
-    action: EnumProperty(items=(
-        ("DISCOVER", "列出函数", ""), ("APPROVE", "批准执行", ""),
-        ("REVOKE", "撤销批准", ""),
+    action: EnumProperty(name="操作", description="选择函数文件操作", items=(
+        ("DISCOVER", "列出函数", FUNCTION_DESCRIPTIONS["DISCOVER"]),
+        ("APPROVE", "批准执行", FUNCTION_DESCRIPTIONS["APPROVE"]),
+        ("REVOKE", "撤销批准", FUNCTION_DESCRIPTIONS["REVOKE"]),
     ))
-    slot: EnumProperty(items=FUNCTION_SLOTS, default="color_function")
+    slot: EnumProperty(name="函数用途", description="选择要设置的函数", items=FUNCTION_SLOTS, default="color_function")
+
+    @classmethod
+    def description(cls, context, properties):
+        return FUNCTION_DESCRIPTIONS.get(properties.action, cls.bl_description)
 
     @classmethod
     def poll(cls, context):
@@ -141,17 +173,27 @@ class DroneAnimLightFunctionOperator(Operator):
 class DroneAnimLightJSONOperator(Operator):
     bl_idname = "drones_anim.light_effect_json"
     bl_label = "灯光效果 JSON"
+    bl_description = "导入或导出灯光效果设置"
     bl_options = {"REGISTER", "UNDO"}
 
-    action: EnumProperty(items=(("IMPORT", "导入", ""), ("EXPORT", "导出", "")))
-    filepath: StringProperty(name="文件", subtype="FILE_PATH")
+    action: EnumProperty(name="操作", description="选择导入或导出灯效", items=(("IMPORT", "导入", "从 JSON 文件导入灯效"), ("EXPORT", "导出", "将灯效导出为 JSON 文件")))
+    filepath: StringProperty(name="文件", description="选择灯效 JSON 文件", subtype="FILE_PATH")
     filter_glob: StringProperty(default="*.json", options={"HIDDEN"})
-    export_filter: EnumProperty(name="导出范围", items=(
-        ("ALL", "全部效果", ""), ("ENABLED", "已启用效果", ""), ("SELECTED", "当前选中效果", ""),
+    export_filter: EnumProperty(name="导出范围", description="选择要导出的灯效", items=(
+        ("ALL", "全部效果", "导出列表中的全部灯效"),
+        ("ENABLED", "已启用效果", "只导出已启用的灯效"),
+        ("SELECTED", "当前选中效果", "只导出当前选中的灯效"),
     ))
-    import_filter: EnumProperty(name="导入范围", items=(
-        ("ALL", "全部效果", ""), ("ENABLED", "已启用效果", ""),
+    import_filter: EnumProperty(name="导入范围", description="选择要导入的灯效", items=(
+        ("ALL", "全部效果", "导入文件中的全部灯效"),
+        ("ENABLED", "已启用效果", "只导入文件中已启用的灯效"),
     ))
+
+    @classmethod
+    def description(cls, context, properties):
+        if properties.action == "IMPORT":
+            return "从 JSON 文件导入灯效设置；不会自动批准 Python 文件"
+        return "将灯效设置导出为 JSON 文件；素材仅保存名称引用"
 
     def invoke(self, context, event):
         context.window_manager.fileselect_add(self)

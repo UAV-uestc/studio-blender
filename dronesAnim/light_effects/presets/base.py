@@ -29,7 +29,19 @@ class PresetMeta:
 
 
 _PRESETS: MutableMapping[str, PresetMeta] = OrderedDict()
-"""Insertion-ordered.  Order here = order in the UI dropdown = circled number."""
+"""Insertion-ordered; the order also determines saved enum values."""
+
+_CATEGORY_LABELS = {
+    "basic": "基础",
+    "chasing_tails": "追逐",
+    "filling": "填充",
+    "generic": "编号灯效",
+    "groups": "分组",
+    "radar_scan": "雷达扫描",
+    "radial": "径向",
+    "sweep": "扫光",
+    "wave": "波浪与脉冲",
+}
 
 NULL_PRESET_ID: Final[str] = "_null"
 """Special preset ID for the case when a preset is not selected. Note that it cannot be
@@ -88,14 +100,14 @@ def _build_enum_items() -> list[tuple[str, str, str]]:
     its strings) live for the entire lifetime of the addon, which is required
     by Blender to avoid use-after-free on the C side.
 
-    Numbering format: 「1」「2」「3」... (full-width brackets)
-    Order: v5.1 custom effects first, then original effects (reversed order)
+    Preserve registration order because Blender stores the enum's numeric value.
     """
-    items: list[tuple[str, str, str]] = [(NULL_PRESET_ID, "<None>", "None")]
+    items: list[tuple[str, str, str]] = [(NULL_PRESET_ID, "未选择", "未选择内置效果")]
     for index, meta in enumerate(iter_preset_mapping(), 1):
-        prefix = f"[{index}] "
-        display = f"{prefix}{meta.label}"
-        items.append((meta.id, display, meta.description or meta.label))
+        category = _CATEGORY_LABELS.get(meta.function.__module__.rsplit(".", 1)[-1], "其他")
+        label = meta.translations.get("zh", meta.label)
+        display = f"[{index}] {category}：{label}"
+        items.append((meta.id, display, label))
     return items
 
 

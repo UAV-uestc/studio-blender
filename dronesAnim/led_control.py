@@ -273,6 +273,15 @@ class DroneAnimApplyLEDColorsOperator(Operator):
     )
 
     @classmethod
+    def description(cls, context, properties):
+        color = {"PRIMARY": "主颜色", "SECONDARY": "副颜色", "GRADIENT": "渐变色"}.get(properties.color)
+        if color is None:
+            return cls.bl_description
+        if properties.fade:
+            return f"为选中的无人机从上一个颜色关键帧渐变至{color}"
+        return f"在当前帧为选中的无人机应用{color}"
+
+    @classmethod
     def poll(cls, context):
         return (
             context.scene is not None
