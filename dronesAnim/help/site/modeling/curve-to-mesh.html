@@ -9,10 +9,10 @@
       
       
       
-        <link rel="prev" href="drone-attachment.html">
+        <link rel="prev" href="mesh-formation.html">
       
       
-        <link rel="next" href="../lighting/led.html">
+        <link rel="next" href="drone-attachment.html">
       
       
         
@@ -23,7 +23,7 @@
     
     
       
-        <title>曲线生成 Mesh - DronesAnim 使用手册</title>
+        <title>曲线队形制作 - DronesAnim 使用手册</title>
       
     
     
@@ -41,6 +41,8 @@
     
       
     
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
     
     <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -60,7 +62,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#mesh" class="md-skip">
+        <a href="#_1" class="md-skip">
           跳转至
         </a>
       
@@ -96,7 +98,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              曲线生成 Mesh
+              曲线队形制作
             
           </span>
         </div>
@@ -266,7 +268,7 @@
   <span class="md-ellipsis">
     
   
-    建模与附着
+    队形制作
   
 
     
@@ -282,7 +284,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    建模与附着
+    队形制作
   
 
           </label>
@@ -295,14 +297,42 @@
   
   
     <li class="md-nav__item">
-      <a href="drone-attachment.html" class="md-nav__link">
+      <a href="index.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    无人机附着
+    制作流程
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="mesh-formation.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    网格队形制作
   
 
     
@@ -339,7 +369,7 @@
   <span class="md-ellipsis">
     
   
-    曲线生成 Mesh
+    曲线队形制作
   
 
     
@@ -357,7 +387,7 @@
   <span class="md-ellipsis">
     
   
-    曲线生成 Mesh
+    曲线队形制作
   
 
     
@@ -383,7 +413,68 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#_1" class="md-nav__link">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        准备曲线
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="准备曲线">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. 添加曲线
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. 编辑曲线轮廓
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. 回到物体模式
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        开放、闭合与空间曲线
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
     <span class="md-ellipsis">
       
         选择一条或多条曲线
@@ -394,7 +485,7 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_2" class="md-nav__link">
+  <a href="#_5" class="md-nav__link">
     <span class="md-ellipsis">
       
         按顶点总数生成
@@ -405,7 +496,7 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_3" class="md-nav__link">
+  <a href="#_6" class="md-nav__link">
     <span class="md-ellipsis">
       
         按间距生成
@@ -416,7 +507,7 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_4" class="md-nav__link">
+  <a href="#_7" class="md-nav__link">
     <span class="md-ellipsis">
       
         编辑结果顶点
@@ -427,7 +518,7 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_5" class="md-nav__link">
+  <a href="#_8" class="md-nav__link">
     <span class="md-ellipsis">
       
         重复生成与原曲线的关系
@@ -435,12 +526,68 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="重复生成与原曲线的关系">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        尚未附着无人机时，怎样重新生成
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        已经附着无人机时，怎样重新生成
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
     </ul>
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="drone-attachment.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    无人机附着
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -570,91 +717,7 @@
   <span class="md-ellipsis">
     
   
-    灯效列表
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../lighting/presets.html" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    内置灯效
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../lighting/video-projection.html" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    视频投影
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../lighting/import-export.html" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    JSON 复用
+    灯效
   
 
     
@@ -866,7 +929,68 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#_1" class="md-nav__link">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        准备曲线
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="准备曲线">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. 添加曲线
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. 编辑曲线轮廓
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. 回到物体模式
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        开放、闭合与空间曲线
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
     <span class="md-ellipsis">
       
         选择一条或多条曲线
@@ -877,7 +1001,7 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_2" class="md-nav__link">
+  <a href="#_5" class="md-nav__link">
     <span class="md-ellipsis">
       
         按顶点总数生成
@@ -888,7 +1012,7 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_3" class="md-nav__link">
+  <a href="#_6" class="md-nav__link">
     <span class="md-ellipsis">
       
         按间距生成
@@ -899,7 +1023,7 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_4" class="md-nav__link">
+  <a href="#_7" class="md-nav__link">
     <span class="md-ellipsis">
       
         编辑结果顶点
@@ -910,13 +1034,41 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_5" class="md-nav__link">
+  <a href="#_8" class="md-nav__link">
     <span class="md-ellipsis">
       
         重复生成与原曲线的关系
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="重复生成与原曲线的关系">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        尚未附着无人机时，怎样重新生成
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        已经附着无人机时，怎样重新生成
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -937,22 +1089,155 @@
 
 
 
-<h1 id="mesh">曲线生成 Mesh</h1>
-<p>本页为提纲，详细步骤和截图待补充。</p>
-<h2 id="_1">选择一条或多条曲线</h2>
-<!-- 待补充 -->
-
-<h2 id="_2">按顶点总数生成</h2>
-<!-- 待补充 -->
-
-<h2 id="_3">按间距生成</h2>
-<!-- 待补充 -->
-
-<h2 id="_4">编辑结果顶点</h2>
-<!-- 待补充 -->
-
-<h2 id="_5">重复生成与原曲线的关系</h2>
-<!-- 待补充 -->
+<h1 id="_1">曲线队形制作</h1>
+<p>先绘制曲线，再用插件的 <strong>曲线生成 Mesh</strong> 按总数量或间距生成队形顶点。生成后可以手动微调，最后附着无人机。</p>
+<div class="admonition attention">
+<p class="admonition-title">Attention</p>
+<p><strong>在后续的无人机附着中，生成的 Mesh 顶点会被视为无人机位置，每个顶点对应一架无人机。</strong> 因此需要注意生成后的网格顶点数量与间距，而不是原曲线的控制点数量。</p>
+</div>
+<p>入口：在 3D 视图按 <strong>N</strong> 展开侧栏，打开 <strong>无人机动画 → 曲线生成 Mesh</strong>。</p>
+<p><strong>按顶点数生成 Mesh</strong>：使用面板第一行，指定要生成的顶点总数。适合已经确定无人机数量的情况；多选曲线时，数量按各条路径长度分配。</p>
+<p><strong>按间距生成 Mesh</strong>：使用面板第二行，指定沿曲线的最小目标间距，由插件计算能放下的顶点数量。曲线过短、必须保留最少端点时存在例外，见 <a href="#spacing">按间距生成</a>。</p>
+<p>本功能只生成可编辑 Mesh，不会自动创建无人机。选中曲线并处于物体模式时，可以点击对应行的 <strong>生成 Mesh</strong> 按钮。</p>
+<p><a href="../images/modeling/curve-object-mode.png"><img alt="选中曲线后，右侧无人机动画侧栏中的曲线生成 Mesh 面板" src="../images/modeling/curve-object-mode.png" /></a></p>
+<p><em>右侧“曲线生成 Mesh”面板。点击图片可查看原图。</em></p>
+<h2 id="_2">准备曲线</h2>
+<p>Blender 原生支持 <strong>贝塞尔曲线、圆环、NURBS 曲线、NURBS 圆环、路径曲线</strong> 等类型。一般使用 <strong>贝塞尔曲线（Bézier curve）</strong> 绘制轮廓，下面也以它为例；其他类型的曲线同样可以用于生成 Mesh。</p>
+<div class="admonition tip">
+<p class="admonition-title">曲线基础教材</p>
+<p>不熟悉 Blender 曲线时，可以先阅读官方中文手册的 <a href="https://docs.blender.org/manual/zh-hans/5.2/modeling/curves/introduction.html">曲线简介</a>。</p>
+</div>
+<h3 id="1">1. 添加曲线</h3>
+<p>在物体模式打开 3D 视图顶部的 <strong>添加 → 曲线</strong>，选择适合造型的曲线类型。如果已经有曲线物体，直接选中它即可。</p>
+<p><a href="../images/modeling/curve-add-menu.png"><img alt="添加菜单的曲线子菜单，显示贝塞尔、圆环、NURBS 和路径曲线选项" src="../images/modeling/curve-add-menu.png" /></a></p>
+<p><em>图 1：通过“添加 → 曲线”选择类型；无需限定为贝塞尔曲线。</em></p>
+<h3 id="2">2. 编辑曲线轮廓</h3>
+<p>选中曲线，按 <strong>Tab</strong> 进入编辑模式。选择控制点，按 <strong>G</strong> 移动，调整出需要的轮廓。</p>
+<ul>
+<li><strong>贝塞尔曲线</strong>：可以调整控制点和两侧手柄，控制转弯方向与弯曲程度。</li>
+<li><strong>NURBS 曲线、路径曲线</strong>：主要调整控制点。控制点构成的控制多边形不一定与最终曲线重合，不使用贝塞尔式的两侧手柄。</li>
+</ul>
+<p><a href="../images/modeling/curve-edit-controls.png"><img alt="贝塞尔曲线的编辑模式，显示控制点、手柄及实际曲线轮廓" src="../images/modeling/curve-edit-controls.png" /></a></p>
+<p><em>图 2：贝塞尔示例。控制点与两侧手柄用来调整形状，实际曲线显示为平滑线条。</em></p>
+<div class="admonition note">
+<p class="admonition-title">控制点与采样顶点</p>
+<p>后续生成的 Mesh 顶点沿实际曲线分布，不是直接采用这些控制点的位置。</p>
+</div>
+<p>贝塞尔曲线的手柄可以切换模式。在编辑模式下选中控制点，按 <strong>V</strong> 打开手柄类型菜单，选择需要的模式：</p>
+<p><a href="../images/modeling/curve-handle-menu.png"><img alt="按 V 打开的设置控制柄类型菜单，显示自动、矢量、对齐和自由等选项" src="../images/modeling/curve-handle-menu.png" /></a></p>
+<p><em>手柄类型菜单，截图中高亮的是“矢量”。</em></p>
+<table>
+<thead>
+<tr>
+<th>手柄模式</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>自动（Automatic）</td>
+<td>Blender 自动调整手柄，使曲线平滑，适合先画整体轮廓</td>
+</tr>
+<tr>
+<td>矢量（Vector）</td>
+<td>手柄朝向相邻控制点，适合折线和尖角</td>
+</tr>
+<tr>
+<td>对齐（Aligned）</td>
+<td>两侧手柄保持共线，适合保持平滑连接并手动调整弯曲程度</td>
+</tr>
+<tr>
+<td>自由（Free）</td>
+<td>两侧手柄独立调整，适合不对称转弯和局部精修</td>
+</tr>
+</tbody>
+</table>
+<p>一般先用 <strong>自动</strong> 手柄调整整体轮廓，需要尖角时切换为 <strong>矢量</strong>，需要精细控制时使用 <strong>对齐</strong> 或 <strong>自由</strong>。手柄模式只控制曲线形状，后续生成的 Mesh 顶点数量和间距仍由插件面板设置。</p>
+<p>控制点挤出、手柄类型等操作，还可参考官方手册的 <a href="https://docs.blender.org/manual/zh-hans/5.2/modeling/curves/editing/control_points.html">曲线控制点</a>。</p>
+<h3 id="3">3. 回到物体模式</h3>
+<p>曲线准备好后，按 <strong>Tab</strong> 回到物体模式，保持曲线选中。接下来选择按顶点总数或间距生成 Mesh。</p>
+<p><a href="../images/modeling/curve-object-mode.png"><img alt="回到物体模式后，曲线以橙色轮廓显示，右侧生成 Mesh 按钮可用" src="../images/modeling/curve-object-mode.png" /></a></p>
+<p><em>图 3：左上角显示“物体模式”，控制点和手柄已隐藏，选中的曲线显示为橙色。此时可使用右侧的“曲线生成 Mesh”。</em></p>
+<h3 id="_3">开放、闭合与空间曲线</h3>
+<p>例如，为了描一个图案，你分别添加了两条贝塞尔曲线，每条都是一条连续路径。这时有 <strong>两个曲线物体，每个物体里各有一条样条（Spline）</strong>。</p>
+<p><strong>样条就是物体里面那条独立路径</strong>。如果把这两个曲线物体合并为一个，物体数量变成一个，里面仍然有两条样条。</p>
+<p>使用本插件时不必先合并：直接选中两条曲线，一起点击 <strong>生成 Mesh</strong>，会生成 <strong>一个网格物体</strong>，里面包含两条路径采样得到的点和边。输入的顶点数是两条路径合计的数量；原曲线物体继续保留。</p>
+<p>曲线可以位于同一平面，也可以在空间中起伏。需要闭合轮廓时，在编辑模式选中相应样条的控制点，通过 <strong>F3</strong> 搜索并执行 <strong>切换循环（Toggle Cyclic）</strong>，连接首尾。</p>
+<p>请先保留曲线的线条形态。倒角厚度等设置可能使求值结果变成曲面，导致无法读取采样点；遇到“有效采样点不足”时，先检查这些设置。</p>
+<h2 id="_4">选择一条或多条曲线</h2>
+<p>在物体模式选中要转换的曲线；按住 <strong>Shift</strong> 可以追加选择多条。插件会处理所有选中曲线物体中的全部样条，未选中的曲线不会参与转换。</p>
+<p>多条样条会合并输出为一个 Mesh，但它们仍是独立的顶点链或闭环。相交、重叠的位置不会自动合并。</p>
+<h2 id="_5">按顶点总数生成</h2>
+<p>已确定无人机数量时，使用面板第一行。</p>
+<ol>
+<li>在 <strong>顶点数</strong> 中输入全部所选曲线合计需要的数量。</li>
+<li>点击同一行的 <strong>生成 Mesh</strong>。</li>
+<li>查看生成的 <code>Curve Sample Mesh</code>，确认顶点分布。</li>
+</ol>
+<p>数量按各条样条在场景中的长度比例分配，再沿每条样条的弧长均分。例如，两条开放样条长度分别为 10 m 和 20 m，输入总数 <strong>30</strong>，会分别分配 <strong>10</strong> 和 <strong>20</strong> 个顶点。</p>
+<p>开放样条至少需要 2 个顶点，闭合样条至少需要 3 个；总数不足时会提示错误，不生成网格。较短样条先满足最少数量后，其余数量再分配给其他样条。</p>
+<p><a id="spacing"></a></p>
+<h2 id="_6">按间距生成</h2>
+<p><strong>在沿曲线的间距不低于指定值的情况下，尽可能放入更多顶点，供后续附着无人机。</strong> 使用面板第二行；曲线过短、必须保留最少点数时除外。</p>
+<p>例如，一条长 <strong>11 m</strong> 的开放曲线，指定间距 <strong>2 m</strong>，顶点数为 <strong>⌊11 ÷ 2⌋ + 1 = 6</strong>。其中 <strong>⌊ ⌋</strong> 表示向下取整，<strong>+1</strong> 是因为开放曲线的两端都要有点。6 个顶点分成 5 段，沿曲线均分后，实际间距为 <strong>11 ÷ 5 = 2.2 m</strong>。</p>
+<ol>
+<li>在 <strong>间距</strong> 中输入目标弧长间距。</li>
+<li>点击同一行的 <strong>生成 Mesh</strong>。</li>
+<li>查看完成提示中的顶点数量与实际弧长间距。</li>
+</ol>
+<p>插件对每条样条分别计算分段数，再沿整条路径均分顶点。</p>
+<table>
+<thead>
+<tr>
+<th>样条类型</th>
+<th>端点处理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>开放曲线</td>
+<td>包含两端；N 个顶点之间有 N−1 段间隔</td>
+</tr>
+<tr>
+<td>闭合曲线</td>
+<td>最后一个点连接第一个点，起点不重复；N 个顶点有 N 段间隔</td>
+</tr>
+</tbody>
+</table>
+<p>曲线过短时，仍保留开放样条至少 2 点、闭合样条至少 3 点，实际间距可能小于设定值，插件会提示。生成的顶点总数不能超过 10000，超出时请增大间距或减少所选曲线。</p>
+<div class="admonition warning">
+<p class="admonition-title">沿曲线的间距不等于无人机之间的直线距离</p>
+<p>当前按曲线长度均分，不会额外为尖角增加顶点或自动避让。急弯、交叉以及相邻曲线处，点之间的直线距离可能更小。可以先微调生成的顶点，附着无人机后再结合实时安全检查处理。</p>
+</div>
+<h2 id="_7">编辑结果顶点</h2>
+<p>生成完成后，插件会选中输出网格。</p>
+<ol>
+<li>按 <strong>Tab</strong> 进入编辑模式，切换到顶点选择。</li>
+<li>选中需要调整的顶点，按 <strong>G</strong> 移动；也可以沿现有边使用顶点滑移。</li>
+<li>调整完毕后，按 <strong>Tab</strong> 回到物体模式。</li>
+<li>整理场景中其他网格，再继续 <a href="drone-attachment.html">无人机附着</a>。</li>
+</ol>
+<p>输出网格只有顶点和连接边，没有面，也能正常附着无人机。原曲线会保留，方便修改后再次生成。</p>
+<h2 id="_8">重复生成与原曲线的关系</h2>
+<p>生成结果是<strong>当前帧的静态 Mesh</strong>。曲线本身有动画时，请先切换到需要的帧再生成；随后移动原曲线、修改控制点或播放曲线动画，都不会自动更新已生成的 Mesh。</p>
+<p><strong>再次点击“生成 Mesh”会创建新网格，不会更新或覆盖上一次的结果。</strong> 例如，先按 100 个顶点生成一次，再改成 80 个重新生成，场景中会同时保留 100 点和 80 点的两份网格。</p>
+<h3 id="_9">尚未附着无人机时，怎样重新生成</h3>
+<ol>
+<li>选中上一次生成的 <code>Curve Sample Mesh</code> 并删除，保留原曲线。</li>
+<li>重新选中原曲线。需要改形状，就进入编辑模式调整后回到物体模式；只改数量或间距，则直接修改面板里的参数。</li>
+<li>点击对应行的 <strong>生成 Mesh</strong>，得到新的结果网格。</li>
+</ol>
+<p>新网格按原曲线重新计算。若此前直接移动过旧 Mesh 的顶点，这些微调不会自动带到新网格中，需要重新调整。</p>
+<h3 id="_10">已经附着无人机时，怎样重新生成</h3>
+<p>先保存文件，并按 <a href="drone-attachment.html#regenerate">清除和重新生成</a> 清除旧无人机及附着关系，再执行上面的三步。新网格准备好后，重新附着无人机。</p>
+<div class="admonition warning">
+<p class="admonition-title">已有动画或灯效时，先备份</p>
+<p>重新附着不会保留旧无人机的位置、颜色关键帧或已烘焙灯光动画。灯效配置中的对象引用和作用范围也需要重新检查。不要直接删除仍被无人机跟随的旧网格。</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">附着前只保留需要的结果网格</p>
+<p>原曲线不会参与网格附着，但每次生成留下的旧 Mesh 会参与，即使已经隐藏。仅选中新结果不能排除旧结果。</p>
+</div>
 
 
 

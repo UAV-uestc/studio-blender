@@ -9,7 +9,7 @@
       
       
       
-        <link rel="prev" href="../modeling/curve-to-mesh.html">
+        <link rel="prev" href="../modeling/drone-attachment.html">
       
       
         <link rel="next" href="uv-sampling.html">
@@ -41,6 +41,8 @@
     
       
     
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
     
     <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -264,7 +266,7 @@
   <span class="md-ellipsis">
     
   
-    建模与附着
+    队形制作
   
 
     
@@ -280,7 +282,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    建模与附着
+    队形制作
   
 
           </label>
@@ -293,14 +295,42 @@
   
   
     <li class="md-nav__item">
-      <a href="../modeling/drone-attachment.html" class="md-nav__link">
+      <a href="../modeling/index.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    无人机附着
+    制作流程
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../modeling/mesh-formation.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    网格队形制作
   
 
     
@@ -328,7 +358,35 @@
   <span class="md-ellipsis">
     
   
-    曲线生成 Mesh
+    曲线队形制作
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../modeling/drone-attachment.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    无人机附着
   
 
     
@@ -468,7 +526,7 @@
   <a href="#_1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        设置单色
+        选择无人机与显示方式
       
     </span>
   </a>
@@ -479,7 +537,7 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        制作颜色变化
+        设置单色
       
     </span>
   </a>
@@ -488,6 +546,17 @@
       
         <li class="md-nav__item">
   <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        制作颜色变化
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
     <span class="md-ellipsis">
       
         颜色关键帧与灯效的关系
@@ -548,91 +617,7 @@
   <span class="md-ellipsis">
     
   
-    灯效列表
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="presets.html" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    内置灯效
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="video-projection.html" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    视频投影
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="import-export.html" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    JSON 复用
+    灯效
   
 
     
@@ -847,7 +832,7 @@
   <a href="#_1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        设置单色
+        选择无人机与显示方式
       
     </span>
   </a>
@@ -858,7 +843,7 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        制作颜色变化
+        设置单色
       
     </span>
   </a>
@@ -867,6 +852,17 @@
       
         <li class="md-nav__item">
   <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        制作颜色变化
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
     <span class="md-ellipsis">
       
         颜色关键帧与灯效的关系
@@ -894,15 +890,73 @@
 
 
 <h1 id="led">LED 基础颜色</h1>
-<p>本页为提纲，详细步骤和截图待补充。</p>
-<h2 id="_1">设置单色</h2>
-<!-- 待补充 -->
-
-<h2 id="_2">制作颜色变化</h2>
-<!-- 待补充 -->
-
-<h2 id="_3">颜色关键帧与灯效的关系</h2>
-<!-- 待补充 -->
+<p><strong>LED</strong> 用来设置无人机的基础颜色，并在当前帧插入颜色关键帧。可以给选中的无人机统一上色，也可以让颜色随时间渐变。</p>
+<p>入口：在 3D 视图按 <strong>N</strong> 展开侧栏，打开 <strong>灯光控制 → LED</strong>。</p>
+<p><a href="../images/lighting/led-panel.png"><img alt="密集点阵无人机与 LED 面板，显示主颜色、副颜色及应用和渐变至按钮" src="../images/lighting/led-panel.png" /></a></p>
+<p><em>示例使用 21 × 21、共 441 架无人机。右侧为 LED 设置，点击图片可查看原图。</em></p>
+<h2 id="_1">选择无人机与显示方式</h2>
+<ol>
+<li>回到 <strong>物体模式</strong>，选中要设置颜色的无人机。可以在大纲视图中通过 <code>Drones</code> 集合选择，避免误选源网格。</li>
+<li>在 <strong>LED → 显示方式</strong> 中选择预览方式。</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>显示方式</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>材质显示</td>
+<td>在无人机模型上显示颜色。使用实体视图时，将颜色类型设为“物体”；材质预览或渲染视图还可查看发光材质</td>
+</tr>
+<tr>
+<td>彩色标记</td>
+<td>用彩色点标记显示最终灯光，可调整“标记大小”，适合数量较多的队形</td>
+</tr>
+<tr>
+<td>不显示标记</td>
+<td>关闭彩色点标记，不会删除已写入的颜色关键帧</td>
+</tr>
+</tbody>
+</table>
+<p>切换显示方式不等于设置颜色。<strong>主颜色、副颜色是待使用的颜色，点击“应用”或“渐变至”后才会写入无人机。</strong></p>
+<div class="admonition note">
+<p class="admonition-title">彩色标记需要视口叠加层</p>
+<p>彩色标记依赖 3D 视图的叠加层显示。若看不到标记，检查叠加层开关。材质显示时若出现“请将实体视图颜色设为物体”等提示，按提示调整视图颜色设置。</p>
+</div>
+<h2 id="_2">设置单色</h2>
+<ol>
+<li>选中需要上色的无人机。</li>
+<li>把时间线移动到希望变色的帧。</li>
+<li>点击 <strong>主颜色</strong> 色块，选择颜色。</li>
+<li>点击主颜色下方的 <strong>应用</strong>。</li>
+<li>移动时间线或播放动画，检查变色时机。</li>
+</ol>
+<p><strong>副颜色</strong> 使用方式相同：选择副颜色后，点击它下方的 <strong>应用</strong>。两种颜色便于反复切换；中间的双向箭头只交换主、副色设置，不会直接给无人机上色。</p>
+<p>“应用”用于在当前帧直接切换为目标色。为了避免提前渐变，当前帧晚于场景起始帧时，插件会在前一帧补一个原颜色关键帧。例如在第 40 帧应用红色，会在第 39 帧记录原颜色，第 40 帧切换为红色。</p>
+<div class="admonition attention">
+<p class="admonition-title">只作用于选中的插件无人机</p>
+<p>LED 的“应用”和“渐变至”只处理本插件管理的选中无人机。仅选中源网格不会给附着在它上面的无人机上色；没有选中无人机时按钮不可用。</p>
+</div>
+<h2 id="_3">制作颜色变化</h2>
+<p>希望颜色逐渐变化时，使用 <strong>渐变至</strong>。它在当前帧写入目标颜色，使颜色从前一个颜色关键帧逐渐过渡到当前帧。</p>
+<p>例如，让无人机从第 1 帧的蓝色渐变到第 40 帧的红色：</p>
+<ol>
+<li>选中这组无人机，在第 <strong>1</strong> 帧将主颜色设为蓝色，点击 <strong>应用</strong>。</li>
+<li>将时间线移动到第 <strong>40</strong> 帧。</li>
+<li>将副颜色设为红色，点击副颜色下方的 <strong>渐变至</strong>。</li>
+<li>在第 1～40 帧之间预览，检查颜色变化。</li>
+</ol>
+<p><strong>关键区别：应用是在目标帧切换颜色，渐变至是在两个颜色关键帧之间逐渐变色。</strong> 如果中间已有其他颜色关键帧，过渡会受到这些关键帧影响，需要先检查时间线。</p>
+<h2 id="_4">颜色关键帧与灯效的关系</h2>
+<p>LED 设置的是无人机的<strong>基础颜色</strong>。<a href="uv-sampling.html">UV 纹理采样</a> 也会写入这一层颜色；在同一帧对同一架无人机再次写入颜色，会更新对应的颜色关键帧。</p>
+<p><a href="effects.html">灯效</a> 面板中的效果在基础颜色之上叠加。因此，即使 LED 的关键帧已写入，上方灯效也可能覆盖其显示结果。排查时可暂时关闭 <strong>启用灯光效果</strong>，单独检查基础颜色，再恢复灯效。</p>
+<div class="admonition warning">
+<p class="admonition-title">重新生成无人机不会继承颜色动画</p>
+<p>清除旧无人机再重新附着，会创建新对象，原无人机上的颜色关键帧不会自动转移。已有灯光动画时，请先保存备份，详见 <a href="../modeling/drone-attachment.html#regenerate">无人机附着</a>。</p>
+</div>
 
 
 

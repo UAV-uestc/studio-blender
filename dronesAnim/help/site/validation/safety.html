@@ -9,7 +9,7 @@
       
       
       
-        <link rel="prev" href="../lighting/import-export.html">
+        <link rel="prev" href="../lighting/effects.html">
       
       
         <link rel="next" href="motion-analysis.html">
@@ -41,6 +41,8 @@
     
       
     
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
     
     <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -264,7 +266,7 @@
   <span class="md-ellipsis">
     
   
-    建模与附着
+    队形制作
   
 
     
@@ -280,7 +282,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    建模与附着
+    队形制作
   
 
           </label>
@@ -293,14 +295,42 @@
   
   
     <li class="md-nav__item">
-      <a href="../modeling/drone-attachment.html" class="md-nav__link">
+      <a href="../modeling/index.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    无人机附着
+    制作流程
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../modeling/mesh-formation.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    网格队形制作
   
 
     
@@ -328,7 +358,35 @@
   <span class="md-ellipsis">
     
   
-    曲线生成 Mesh
+    曲线队形制作
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../modeling/drone-attachment.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    无人机附着
   
 
     
@@ -466,91 +524,7 @@
   <span class="md-ellipsis">
     
   
-    灯效列表
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../lighting/presets.html" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    内置灯效
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../lighting/video-projection.html" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    视频投影
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../lighting/import-export.html" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    JSON 复用
+    灯效
   
 
     
@@ -712,7 +686,40 @@
   <a href="#_4" class="md-nav__link">
     <span class="md-ellipsis">
       
+        其他检查项目
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
         查看和定位提示
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        检查整个动画
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        示例：从距离警告到重新检查
       
     </span>
   </a>
@@ -869,7 +876,40 @@
   <a href="#_4" class="md-nav__link">
     <span class="md-ellipsis">
       
+        其他检查项目
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
         查看和定位提示
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        检查整个动画
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        示例：从距离警告到重新检查
       
     </span>
   </a>
@@ -894,15 +934,128 @@
 
 
 <h1 id="_1">实时安全检查</h1>
-<p>本页为提纲，详细步骤和截图待补充。</p>
+<p>检查无人机之间的距离、高度以及动画中的速度、加速度和偏航角速度，在 3D 视口中标出触发警告的无人机。它提供问题提示，不会自动调整队形或轨迹。</p>
+<p>入口：在 3D 视图按 <strong>N</strong>，打开 <strong>无人机动画 → 安全检查</strong>。</p>
 <h2 id="_2">启用检查</h2>
-<!-- 待补充 -->
-
+<ol>
+<li>确认无人机已经生成，展开 <strong>安全检查</strong>。</li>
+<li>勾选标题左侧的开关，再勾选需要检查的项目。</li>
+<li>按项目要求设置阈值，查看当前帧的提示；制作动画时还要运行 <strong>检查整个动画</strong>。</li>
+</ol>
+<div class="admonition warning">
+<p class="admonition-title">当前检查范围</p>
+<p>实时安全检查和“检查整个动画”读取的是当前场景中<strong>直接位于 <code>Drones</code> 集合内的网格对象</strong>，目前不会递归检查子集合。要检查全部无人机，请确认它们直接放在 <code>Drones</code> 中，也不要在此集合放无关网格。导出 MAT 和全局运动分析的范围包含子集合，不能用它们的对象数量推断安全检查范围。</p>
+</div>
 <h2 id="_3">设置间距阈值</h2>
-<!-- 待补充 -->
-
-<h2 id="_4">查看和定位提示</h2>
-<!-- 待补充 -->
+<p><strong>距离警告 → 最小距离</strong>是无人机之间允许的最小<strong>世界空间直线距离</strong>。距离小于该值时触发警告；它不同于曲线生成时沿曲线测量的弧长间距。</p>
+<p><strong>检测范围</strong>有两种：</p>
+<ul>
+<li><strong>所有无人机</strong>：不按高度筛选。</li>
+<li><strong>最低导航高度以上</strong>：仅对高度达到或超过“最低”设置的无人机进行距离检查。低于该高度的无人机不参与这项距离比较。</li>
+</ul>
+<p>需要排查地面或低空队形的间距时，应检查这个范围设置。<strong>显示距离警告无人机对连线</strong>会连接距离不足的对象，便于从密集队形中定位问题；再次点击可关闭连线。</p>
+<h2 id="_4">其他检查项目</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>作用</th>
+<th>插件默认值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>高度警告</td>
+<td>达到或超过最高高度时报警；连续采样检测到低于最低导航高度的水平移动时也会报警</td>
+<td>最低 2.5 m，最高 150 m</td>
+</tr>
+<tr>
+<td>速度警告</td>
+<td>比较水平速度及上升、下降速度与相应上限</td>
+<td>水平 10 m/s，垂直 2 m/s</td>
+</tr>
+<tr>
+<td>区分上升</td>
+<td>允许上升、下降使用不同的速度上限</td>
+<td>关闭，默认共用垂直上限</td>
+</tr>
+<tr>
+<td>加速度警告</td>
+<td>比较三维合加速度大小与上限</td>
+<td>4 m/s²</td>
+</tr>
+<tr>
+<td>偏航角速度警告</td>
+<td>检查无人机自身绕 Z 轴的朝向变化速度</td>
+<td>30 度/秒</td>
+</tr>
+</tbody>
+</table>
+<p>默认最小距离为 <strong>3 m</strong>。这些数值是插件初始设置，使用时按项目要求调整。</p>
+<div class="admonition note">
+<p class="admonition-title">最低导航高度的含义</p>
+<p>“最低”并非静止无人机一低于该值就必然报警。它用于低空水平移动检查，也可作为距离检查的高度筛选线。地面静止队形与起飞后的运动需要结合当前检测范围理解。</p>
+</div>
+<h2 id="_5">查看和定位提示</h2>
+<p>触发警告时，视口显示文字和对应位置的方形标记。同一架无人机同时触发多项警告时，可能出现嵌套颜色。</p>
+<table>
+<thead>
+<tr>
+<th>标记颜色</th>
+<th>问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>红色</td>
+<td>距离不足</td>
+</tr>
+<tr>
+<td>橙色</td>
+<td>高度警告</td>
+</tr>
+<tr>
+<td>黄色</td>
+<td>速度超限</td>
+</tr>
+<tr>
+<td>紫色</td>
+<td>加速度超限</td>
+</tr>
+<tr>
+<td>青色</td>
+<td>偏航角速度超限</td>
+</tr>
+</tbody>
+</table>
+<p><a href="../images/quick-start/heart-safety-warning.png"><img alt="心形队形触发距离不足警告，显示最近距离及警告标记" src="../images/quick-start/heart-safety-warning.png" /></a></p>
+<p><em>图中最近距离约 0.22 m，小于 3 m。红色是检查标记，不是无人机设置的灯光颜色。</em></p>
+<ol>
+<li>阅读文字，确认警告类别和当前数值。</li>
+<li>距离问题可打开警告对连线，放大相应区域，调整源网格的已有顶点位置或整体尺寸。</li>
+<li>运动问题应定位到相应帧，检查位置、旋转关键帧及过渡时间；可结合 <a href="motion-analysis.html">运动分析</a> 查看曲线。</li>
+<li>修改后重新检查。若需要增删顶点，先按 <a href="../modeling/drone-attachment.html#regenerate">清除和重新生成</a> 操作。</li>
+</ol>
+<p>标记大小只影响屏幕提示大小，不会改变无人机模型半径、距离阈值或导出数据。需要单独预览灯光时可暂时关闭检查，完成后重新开启。</p>
+<h2 id="_6">检查整个动画</h2>
+<p>实时查看当前帧不足以判断整个区间。速度和偏航角速度需要相邻帧数据，加速度需要更多连续采样；直接跳到一个孤立帧时，缺少历史数据，不能据此判定没有运动超限。</p>
+<ol>
+<li>在 Blender 时间线设置场景的 <strong>起始帧、结束帧</strong>，例如 <strong>1～60</strong>。</li>
+<li>确认检查项目、阈值和范围后，点击 <strong>检查整个动画</strong>。</li>
+<li>等待完成，读取视口中的 <strong>区间检查</strong> 汇总。每项会给出触发警告的帧数及首次出现的帧。</li>
+<li>跳到提示的帧检查原因，修改后再运行一次。</li>
+</ol>
+<p>扫描使用场景时间线的起止范围，<strong>包含两端</strong>；它不读取 MAT 面板的导出范围。例如检查 1～60 帧，导出同一区间则在 MAT 面板填写 1 和 61。</p>
+<p>播放中的实时检查会节流更新，停止播放后会刷新。需要完整逐帧检查时，应使用区间扫描；扫描结果不会在每次修改后自动重新计算。</p>
+<div class="admonition attention">
+<p class="admonition-title">检查通过的范围</p>
+<p>“检查通过：未发现警告”只表示：在当前对象范围、已启用项目、阈值及整数场景采样帧下，没有触发这些检查。关闭某项、排除低空对象或漏放到子集合的无人机，都可能影响结果；检查也不会自动补出采样帧之间的完整轨迹。</p>
+</div>
+<h2 id="_7">示例：从距离警告到重新检查</h2>
+<p>快速开始的心形使用 300 个顶点。若保持点数，可在物体模式选中源网格，用 <strong>S → Shift + Z</strong> 限制为只缩放 XY 平面，增大队形后重新检查；不要一起缩放 Z，以免改变高度。</p>
+<p>本页示例将源网格 XY 尺寸放大 <strong>16 倍</strong>，Z 不变，在同样的 <strong>3 m</strong> 最小距离设置下重新扫描 <strong>1～60 帧</strong>，得到无警告结果。这个倍数仅适用于本页示例，自己的图案应根据实际距离调整，也可以选择减少点数或微调尖角。</p>
+<p><a href="../images/quick-start/heart-safety-resolved.png"><img alt="调整心形源网格后，按原阈值重新扫描 60 帧并显示检查通过" src="../images/quick-start/heart-safety-resolved.png" /></a></p>
+<p><em>保持 300 点与原检查阈值，调整尺寸后重新检查。</em></p>
 
 
 

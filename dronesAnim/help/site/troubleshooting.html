@@ -40,6 +40,8 @@
       
     
     
+      <link rel="stylesheet" href="stylesheets/extra.css">
+    
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -262,7 +264,7 @@
   <span class="md-ellipsis">
     
   
-    建模与附着
+    队形制作
   
 
     
@@ -278,7 +280,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    建模与附着
+    队形制作
   
 
           </label>
@@ -291,14 +293,42 @@
   
   
     <li class="md-nav__item">
-      <a href="modeling/drone-attachment.html" class="md-nav__link">
+      <a href="modeling/index.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    无人机附着
+    制作流程
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="modeling/mesh-formation.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    网格队形制作
   
 
     
@@ -326,7 +356,35 @@
   <span class="md-ellipsis">
     
   
-    曲线生成 Mesh
+    曲线队形制作
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="modeling/drone-attachment.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    无人机附着
   
 
     
@@ -464,91 +522,7 @@
   <span class="md-ellipsis">
     
   
-    灯效列表
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="lighting/presets.html" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    内置灯效
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="lighting/video-projection.html" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    视频投影
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="lighting/import-export.html" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    JSON 复用
+    灯效
   
 
     
@@ -776,7 +750,7 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        按钮不可用
+        快速定位
       
     </span>
   </a>
@@ -787,32 +761,38 @@
   <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
-        生成数量与预期不同
+        安装与按钮
       
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
+    <nav class="md-nav" aria-label="安装与按钮">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#_4" class="md-nav__link">
     <span class="md-ellipsis">
       
-        附着后无法直接移动无人机
+        找不到“无人机动画”或“灯光控制”
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
+        
+          <li class="md-nav__item">
   <a href="#_5" class="md-nav__link">
     <span class="md-ellipsis">
       
-        灯效没有显示
+        按钮为什么是灰色的？
       
     </span>
   </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -820,10 +800,260 @@
   <a href="#_6" class="md-nav__link">
     <span class="md-ellipsis">
       
-        素材或作用对象缺失
+        数量与曲线转换
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="数量与曲线转换">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        为什么生成的无人机比预期多？
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        为什么多条曲线没有各自生成指定数量？
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        为什么按间距生成的实际间距不同？
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        “有效采样点不足”或“修改器改变了顶点数量”
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        附着与跟随
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="附着与跟随">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        附着后为什么不能直接移动无人机？
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        增删顶点后，无人机数量为什么不变？
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        修改原曲线后，为什么无人机没跟着变？
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        再点一次“无人机附着顶点”，为什么全没了？
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        灯光显示
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="灯光显示">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        修改主颜色，为什么无人机没变色？
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_18" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        无人机为什么全是红色？
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_19" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        灯效不生效，或优先级不符合预期
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_20" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        删除或复制灯效后，动画参数不对
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#uv" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        UV 采样
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="UV 采样">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        选择了图片，为什么采样仍然失败？
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#uv_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        修改图片或 UV 后，颜色为什么没有自动更新？
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        素材与作用对象
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="素材与作用对象">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#json" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        换工程、导入 JSON 后，灯效或视频不工作
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#uv_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        为什么 UV 接缝、图像边缘处的颜色不同？
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -831,7 +1061,135 @@
   <a href="#mat" class="md-nav__link">
     <span class="md-ellipsis">
       
-        MAT 导入失败
+        MAT 导出
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="MAT 导出">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_23" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        “没有可导出的无人机”
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_24" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        帧数、时长为什么与时间线数字不同？
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_25" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        “灯效采样失败”或要求在界面中导出
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mat_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MAT 导入
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="MAT 导入">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#pattern-studio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pattern Studio 提示未压缩或格式不符
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_26" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        导入后尺寸、朝向或颜色不对
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_27" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        帮助页面
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="帮助页面">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_28" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        点击“？”提示手册文件缺失
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_29" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        外部教材为什么打不开？
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_30" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        仍然无法解决时
       
     </span>
   </a>
@@ -876,7 +1234,7 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        按钮不可用
+        快速定位
       
     </span>
   </a>
@@ -887,32 +1245,38 @@
   <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
-        生成数量与预期不同
+        安装与按钮
       
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
+    <nav class="md-nav" aria-label="安装与按钮">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#_4" class="md-nav__link">
     <span class="md-ellipsis">
       
-        附着后无法直接移动无人机
+        找不到“无人机动画”或“灯光控制”
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
+        
+          <li class="md-nav__item">
   <a href="#_5" class="md-nav__link">
     <span class="md-ellipsis">
       
-        灯效没有显示
+        按钮为什么是灰色的？
       
     </span>
   </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -920,10 +1284,260 @@
   <a href="#_6" class="md-nav__link">
     <span class="md-ellipsis">
       
-        素材或作用对象缺失
+        数量与曲线转换
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="数量与曲线转换">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        为什么生成的无人机比预期多？
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        为什么多条曲线没有各自生成指定数量？
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        为什么按间距生成的实际间距不同？
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        “有效采样点不足”或“修改器改变了顶点数量”
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        附着与跟随
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="附着与跟随">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        附着后为什么不能直接移动无人机？
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        增删顶点后，无人机数量为什么不变？
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        修改原曲线后，为什么无人机没跟着变？
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        再点一次“无人机附着顶点”，为什么全没了？
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        灯光显示
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="灯光显示">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        修改主颜色，为什么无人机没变色？
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_18" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        无人机为什么全是红色？
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_19" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        灯效不生效，或优先级不符合预期
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_20" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        删除或复制灯效后，动画参数不对
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#uv" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        UV 采样
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="UV 采样">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        选择了图片，为什么采样仍然失败？
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#uv_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        修改图片或 UV 后，颜色为什么没有自动更新？
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        素材与作用对象
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="素材与作用对象">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#json" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        换工程、导入 JSON 后，灯效或视频不工作
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#uv_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        为什么 UV 接缝、图像边缘处的颜色不同？
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -931,7 +1545,135 @@
   <a href="#mat" class="md-nav__link">
     <span class="md-ellipsis">
       
-        MAT 导入失败
+        MAT 导出
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="MAT 导出">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_23" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        “没有可导出的无人机”
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_24" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        帧数、时长为什么与时间线数字不同？
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_25" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        “灯效采样失败”或要求在界面中导出
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mat_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MAT 导入
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="MAT 导入">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#pattern-studio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pattern Studio 提示未压缩或格式不符
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_26" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        导入后尺寸、朝向或颜色不对
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_27" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        帮助页面
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="帮助页面">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_28" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        点击“？”提示手册文件缺失
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_29" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        外部教材为什么打不开？
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_30" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        仍然无法解决时
       
     </span>
   </a>
@@ -956,24 +1698,196 @@
 
 
 <h1 id="_1">常见问题</h1>
-<p>本页为提纲，详细步骤和截图待补充。</p>
-<h2 id="_2">按钮不可用</h2>
-<!-- 待补充 -->
-
-<h2 id="_3">生成数量与预期不同</h2>
-<!-- 待补充 -->
-
-<h2 id="_4">附着后无法直接移动无人机</h2>
-<!-- 待补充 -->
-
-<h2 id="_5">灯效没有显示</h2>
-<!-- 待补充 -->
-
-<h2 id="_6">素材或作用对象缺失</h2>
-<!-- 待补充 -->
-
-<h2 id="mat">MAT 导入失败</h2>
-<!-- 待补充 -->
+<p>先看 Blender 操作完成后的提示和面板底部的错误信息，再按下面的现象排查。不要遇到问题就反复点击“无人机附着顶点”：已有附着时，这个按钮会删除旧无人机。</p>
+<h2 id="_2">快速定位</h2>
+<table>
+<thead>
+<tr>
+<th>现象</th>
+<th>查看位置</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>找不到插件侧栏、按钮灰色</td>
+<td><a href="#buttons">安装与按钮</a></td>
+</tr>
+<tr>
+<td>生成太多、太少或出现重复队形</td>
+<td><a href="#counts">数量与曲线转换</a></td>
+</tr>
+<tr>
+<td>无人机移不动、解绑后跳位</td>
+<td><a href="#attachment">附着与跟随</a></td>
+</tr>
+<tr>
+<td>颜色不变、显示成红色、灯效被覆盖</td>
+<td><a href="#lights">灯光显示</a></td>
+</tr>
+<tr>
+<td>UV 采样报错或图片改了没效果</td>
+<td><a href="#uv">UV 采样</a></td>
+</tr>
+<tr>
+<td>换工程后素材缺失、视频无法播放</td>
+<td><a href="#resources">素材与作用对象</a></td>
+</tr>
+<tr>
+<td>导出 MAT 失败、数量或帧数不对</td>
+<td><a href="#mat-export">MAT 导出</a></td>
+</tr>
+<tr>
+<td>Pattern Studio 提示未压缩或导入失败</td>
+<td><a href="#mat-import">MAT 导入</a></td>
+</tr>
+<tr>
+<td>问号按钮打不开手册、外部教材打不开</td>
+<td><a href="#manual">帮助页面</a></td>
+</tr>
+</tbody>
+</table>
+<p><a id="buttons"></a></p>
+<h2 id="_3">安装与按钮</h2>
+<h3 id="_4">找不到“无人机动画”或“灯光控制”</h3>
+<ol>
+<li>在 <strong>编辑 → 偏好设置 → 插件</strong> 中搜索 <strong>Dronesanim</strong>，确认插件已安装并启用。</li>
+<li>回到 <strong>3D 视图</strong>，将鼠标放在该区域，按 <strong>N</strong> 打开侧栏。</li>
+<li>查看侧栏的竖向标签；窗口较小时，标签可能挤在边缘，需要调整区域大小。</li>
+</ol>
+<p>安装方法见 <a href="quick-start.html">快速开始</a>。完整 ZIP 包可以拖入 3D 视图安装，也可以通过“从磁盘安装”。</p>
+<h3 id="_5">按钮为什么是灰色的？</h3>
+<table>
+<thead>
+<tr>
+<th>按钮</th>
+<th>先检查</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>曲线的“生成 Mesh”</td>
+<td>回到物体模式，并选中至少一个曲线物体</td>
+</tr>
+<tr>
+<td>无人机附着顶点</td>
+<td>当前场景是否存在网格物体；曲线需先生成 Mesh</td>
+</tr>
+<tr>
+<td>LED 的“应用”“渐变至”</td>
+<td>在物体模式选中本插件的无人机，不能只选源网格</td>
+</tr>
+<tr>
+<td>采样 UV 颜色并插入关键帧</td>
+<td>回到物体模式；图片、UV 或附着问题可能在点击后报错</td>
+</tr>
+<tr>
+<td>导出MAT</td>
+<td>结束帧必须大于起始帧，且使用结束帧不包含的规则</td>
+</tr>
+</tbody>
+</table>
+<p><a id="counts"></a></p>
+<h2 id="_6">数量与曲线转换</h2>
+<h3 id="_7">为什么生成的无人机比预期多？</h3>
+<p>附着会处理当前场景中全部源网格，包括隐藏和未选中的网格。检查默认立方体、参考模型和旧的曲线转换结果是否还在场景里。仅隐藏或取消选择不能排除它们。</p>
+<p>每次点击曲线的 <strong>生成 Mesh</strong> 都会新增一份网格，不会覆盖旧结果。保留多份旧 Mesh 后再附着，会把这些顶点一起生成无人机。处理方法见 <a href="modeling/curve-to-mesh.html">重复生成与原曲线的关系</a>。</p>
+<h3 id="_8">为什么多条曲线没有各自生成指定数量？</h3>
+<p><strong>顶点数</strong>是全部所选曲线中所有样条的合计数量，按长度分配，不是每条曲线各生成这个数量。想分别指定数量时，可逐条选中并生成。</p>
+<h3 id="_9">为什么按间距生成的实际间距不同？</h3>
+<p>插件取整分段数后沿曲线长度均分，因此实际间距通常略大。例如 11 m 的开放曲线、目标间距 2 m，会生成 6 点、5 段，实际间距为 2.2 m。曲线过短时仍需保留最少点数，可能小于目标值。</p>
+<p>这里是<strong>沿曲线的距离</strong>，不是无人机之间的直线距离。急弯、交叉和多条曲线靠近时，仍需检查并微调。详见 <a href="modeling/curve-to-mesh.html#spacing">按间距生成</a>。</p>
+<h3 id="_10">“有效采样点不足”或“修改器改变了顶点数量”</h3>
+<ul>
+<li>曲线有效采样点不足：检查是否有有效路径，以及倒角厚度等设置是否使求值结果变成曲面。</li>
+<li>附着时修改器改变顶点数：先处理源网格修改器，按最终网格顶点生成。即使数量相同，重新排列顶点的操作也可能影响绑定。</li>
+</ul>
+<p><a id="attachment"></a></p>
+<h2 id="_11">附着与跟随</h2>
+<h3 id="_12">附着后为什么不能直接移动无人机？</h3>
+<p>无人机受到 <code>Drone Anim Vertex</code> 位置约束控制，会跟随源网格的一个顶点。微调队形时，应选中<strong>源网格</strong>，进入编辑模式移动已有顶点，或在物体模式调整整个源网格。</p>
+<p>约束位置是 <strong>选中无人机 → 属性编辑器 → 物体约束（链条图标）</strong>。界面截图和手动取消方法见 <a href="modeling/drone-attachment.html">无人机附着</a>。</p>
+<div class="admonition warning">
+<p class="admonition-title">删除约束不是只从当前帧解绑</p>
+<p>直接删除约束会影响整个时间轴，并可能使无人机跳回自身位置或动画。它不会自动保留跟随轨迹，取消前先保存文件，并按需要烘焙或记录位置。</p>
+</div>
+<h3 id="_13">增删顶点后，无人机数量为什么不变？</h3>
+<p>附着只在生成时建立对应关系。新增顶点不会自动补充无人机，删除顶点也不会自动删除旧无人机，还可能导致跟随失效。</p>
+<p>正确顺序是 <strong>保存文件 → 清除旧无人机及附着 → 修改顶点 → 重新附着</strong>。已有动画或灯效时先备份，具体影响见 <a href="modeling/drone-attachment.html#regenerate">清除和重新生成</a>。</p>
+<h3 id="_14">修改原曲线后，为什么无人机没跟着变？</h3>
+<p>曲线转换得到的是生成时所在帧的静态 Mesh。无人机跟随这个 Mesh，不会继续跟随原曲线。后续可编辑 Mesh 顶点；需要按新曲线重新采样时，应按重新生成流程操作。</p>
+<h3 id="_15">再点一次“无人机附着顶点”，为什么全没了？</h3>
+<p>这是当前按钮的清除行为：检测到已有附着后，会删除 <code>Drones</code> 集合及其子集合中的全部网格对象。再次点击才会重新生成。若是误操作，可在继续其他操作前尝试 <strong>Ctrl + Z</strong>，并检查是否完整恢复；否则从备份恢复。</p>
+<p><a id="lights"></a></p>
+<h2 id="_16">灯光显示</h2>
+<h3 id="_17">修改主颜色，为什么无人机没变色？</h3>
+<p>主、副颜色只是待使用的颜色。先在物体模式选中无人机，移动到目标帧，再点击对应颜色下的 <strong>应用</strong> 或 <strong>渐变至</strong>，才会写入关键帧。</p>
+<p>若已经写入，暂时关闭 <strong>灯效 → 启用灯光效果</strong>，单独检查基础颜色。上方灯效可能覆盖 LED 或 UV 的颜色。</p>
+<h3 id="_18">无人机为什么全是红色？</h3>
+<p>先看视口是否有距离、高度等安全警告。红色可能来自<strong>安全检查标记</strong>，不是灯光颜色。查看提示并处理对应问题；如需单独核对灯光，可短暂关闭检查预览，完成后重新开启。</p>
+<h3 id="_19">灯效不生效，或优先级不符合预期</h3>
+<p>依次检查：</p>
+<ol>
+<li>总开关和条目左侧开关是否开启，时间线是否处于生效帧范围。</li>
+<li>影响程度是否大于 0，淡入淡出是否使当前帧的影响降为 0。</li>
+<li>上方条目是否遮住当前效果；普通与视频灯效共用一个列表，靠上的优先级更高。</li>
+<li>空间目标、无人机集合、反向选择和视频捕获范围是否包含目标无人机。</li>
+<li>图片、目标网格、视频及自定义函数是否可用，面板底部是否有错误。</li>
+</ol>
+<p>设置方法见 <a href="lighting/effects.html">灯效</a>。彩色标记还需要启用 3D 视图叠加层；材质显示时，按面板提示选择物体颜色。</p>
+<h3 id="_20">删除或复制灯效后，动画参数不对</h3>
+<p>对带关键帧的灯效条目，删除或复制后应重新核对其参数动画。当前复制操作不复制原条目的参数关键帧；删除条目后，后续条目的动画索引可能错位。</p>
+<div class="admonition warning">
+<p class="admonition-title">修改带动画的灯效列表前先备份</p>
+<p>如果发生错位，先撤销或从备份恢复，再确认条目顺序并重新设置受影响的参数关键帧。不要把复制出的条目直接当成已经继承原灯效的完整动画。</p>
+</div>
+<p><a id="uv"></a></p>
+<h2 id="uv">UV 采样</h2>
+<h3 id="_21">选择了图片，为什么采样仍然失败？</h3>
+<p>UV 采样读取的是<strong>附着源网格的 UV</strong>。每个待采样顶点都要有带 UV 的相邻面，并保留完整、有效的顶点附着约束。曲线生成的纯顶点、边网格不能直接采样，需要先补面并准备 UV。</p>
+<p>UV 层名称留空时使用活动渲染 UV，填写名称时必须与网格中的 UV 层一致。更多提示对应的处理方法见 <a href="lighting/uv-sampling.html">UV 纹理采样</a>。</p>
+<h3 id="uv_1">修改图片或 UV 后，颜色为什么没有自动更新？</h3>
+<p>UV 按钮执行的是一次采样并写入颜色关键帧，不是持续关联。确认 Blender 已加载最新图片，在需要的帧重新采样。同一帧会更新该帧颜色，换帧则写入另一帧。</p>
+<p><a id="resources"></a></p>
+<h2 id="_22">素材与作用对象</h2>
+<h3 id="json">换工程、导入 JSON 后，灯效或视频不工作</h3>
+<p>JSON 保存灯效设置及素材名称等引用，不包含图像像素、视频、网格和集合内容。将素材另外带到新工程，并在条目中重新指定缺失的引用。若重新生成过无人机，也应检查直接引用旧无人机的目标列表。</p>
+<p>视频还需要重新选择可读取的文件、确认素材帧率，并捕获投影视角及影响范围。自定义 Python 函数需要在当前会话中重新批准执行，JSON 不会自动批准。</p>
+<h3 id="uv_2">为什么 UV 接缝、图像边缘处的颜色不同？</h3>
+<p>UV 接缝使用第一个相邻面的坐标，不会平均接缝两侧的颜色。图片边界设置为“重复”时，超出 0～1 的 UV 会平铺；“延伸”使用边缘像素。检查这些设置，以及网格 UV 是否确实对应预期图案。</p>
+<p><a id="mat-export"></a></p>
+<h2 id="mat">MAT 导出</h2>
+<h3 id="_23">“没有可导出的无人机”</h3>
+<p>检查当前场景是否有 <code>Drones</code> 集合，以及需要导出的插件无人机是否仍在该集合或其子集合中。只有源网格、普通球体，或把无人机移出集合，都可能导致没有可导出的对象。先检查集合关系，不要直接重新生成已有动画的无人机。</p>
+<h3 id="_24">帧数、时长为什么与时间线数字不同？</h3>
+<p>MAT 结束帧不包含在范围中，并固定按 30 fps 输出。30 fps 场景起始 1、结束 61，输出 60 帧；24 fps 场景起始 1、结束 49，也是 2 秒，会重采样成 60 帧。</p>
+<p>以导出面板的帧数和时长为准，不要简单用场景整数帧数判断。详细示例见 <a href="export/mat.html">导出 MAT</a>。</p>
+<h3 id="_25">“灯效采样失败”或要求在界面中导出</h3>
+<p>有些错误只会在导出范围的某一帧出现。按提示检查该帧的灯效、素材、目标网格、集合和函数批准状态；修复后重新导出。范围内包含有效视频灯效时，必须使用 Blender 界面导出，并先捕获投影视角。</p>
+<p><a id="mat-import"></a></p>
+<h2 id="mat_1">MAT 导入</h2>
+<h3 id="pattern-studio">Pattern Studio 提示未压缩或格式不符</h3>
+<p>当前插件输出带压缩的 MATLAB v7 / MAT Level 5 文件。先确认导入的是<strong>本次导出的正确文件</strong>，而不是旧插件生成的文件，或经其他工具转存的副本。</p>
+<ol>
+<li>使用当前插件重新导出一个较短区间，换一个文件名，避免混淆。</li>
+<li>核对 Blender 的完成提示和文件保存位置。</li>
+<li>在接收软件重新导入。若仍失败，保留完整报错，核对其要求的字段、类型、单位和压缩规则。</li>
+</ol>
+<p>只改 <code>.mat</code> 扩展名不能改变内部格式。该导出针对 Pattern Studio 对齐，其他软件的 MAT 字段约定可能不同，详见 <a href="export/mat.html">文件中包含什么</a>。</p>
+<h3 id="_26">导入后尺寸、朝向或颜色不对</h3>
+<ul>
+<li>尺寸：核对 Blender 世界坐标比例，以及接收软件的单位解释；当前按世界坐标乘 100 保存。</li>
+<li>朝向：核对双方坐标轴约定，不要只根据某个软件的默认视角判断轴向错误。</li>
+<li>颜色：核对导出时启用的灯效、作用范围及采样帧，而不是只看 LED 主颜色色块。</li>
+<li>时长：接收端按 30 fps 解读，再核对输出帧数。</li>
+</ul>
+<p><a id="manual"></a></p>
+<h2 id="_27">帮助页面</h2>
+<h3 id="_28">点击“？”提示手册文件缺失</h3>
+<p>请使用完整插件 ZIP 安装，保留随包提供的帮助网页与资源。只复制 Python 文件、或移走帮助目录，都会使对应页面无法打开。</p>
+<h3 id="_29">外部教材为什么打不开？</h3>
+<p>手册正文和截图支持离线使用，外部 Blender 官方教材仍需要网络。修改 Markdown 源文件后，也需要重新构建网页才能在浏览器中看到更新。</p>
+<h2 id="_30">仍然无法解决时</h2>
+<p>记录插件版本、Blender 版本、当前帧、操作顺序和完整错误提示，附上能定位问题的面板截图。需要提供复现文件时，使用最小练习场景，移除无关素材与内部工程内容。</p>
 
 
 

@@ -42,6 +42,8 @@
       
     
     
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
     <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -264,7 +266,7 @@
   <span class="md-ellipsis">
     
   
-    建模与附着
+    队形制作
   
 
     
@@ -280,7 +282,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    建模与附着
+    队形制作
   
 
           </label>
@@ -293,14 +295,42 @@
   
   
     <li class="md-nav__item">
-      <a href="../modeling/drone-attachment.html" class="md-nav__link">
+      <a href="../modeling/index.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    无人机附着
+    制作流程
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../modeling/mesh-formation.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    网格队形制作
   
 
     
@@ -328,7 +358,35 @@
   <span class="md-ellipsis">
     
   
-    曲线生成 Mesh
+    曲线队形制作
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../modeling/drone-attachment.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    无人机附着
   
 
     
@@ -466,91 +524,7 @@
   <span class="md-ellipsis">
     
   
-    灯效列表
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../lighting/presets.html" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    内置灯效
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../lighting/video-projection.html" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    视频投影
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../lighting/import-export.html" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    JSON 复用
+    灯效
   
 
     
@@ -751,7 +725,7 @@
   <a href="#_1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        设置起始帧和结束帧
+        导出前准备
       
     </span>
   </a>
@@ -762,7 +736,7 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        场景帧率与导出帧率
+        设置起始帧和结束帧
       
     </span>
   </a>
@@ -773,7 +747,29 @@
   <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
+        场景帧率与导出帧率
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
         导出文件
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        文件中包含什么
       
     </span>
   </a>
@@ -856,7 +852,7 @@
   <a href="#_1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        设置起始帧和结束帧
+        导出前准备
       
     </span>
   </a>
@@ -867,7 +863,7 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        场景帧率与导出帧率
+        设置起始帧和结束帧
       
     </span>
   </a>
@@ -878,7 +874,29 @@
   <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
+        场景帧率与导出帧率
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
         导出文件
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        文件中包含什么
       
     </span>
   </a>
@@ -914,18 +932,151 @@
 
 
 <h1 id="mat">导出 MAT</h1>
-<p>本页为提纲，详细步骤和截图待补充。</p>
-<h2 id="_1">设置起始帧和结束帧</h2>
-<!-- 待补充 -->
-
-<h2 id="_2">场景帧率与导出帧率</h2>
-<!-- 待补充 -->
-
-<h2 id="_3">导出文件</h2>
-<!-- 待补充 -->
-
+<p>将指定时间范围内的无人机<strong>世界坐标位置与最终灯光颜色</strong>导出为 <code>.mat</code>。当前格式按 Pattern Studio 的对齐要求输出，导出采样率固定为 <strong>30 fps</strong>。</p>
+<p>入口：在 3D 视图按 <strong>N</strong> 展开侧栏，打开 <strong>无人机动画 → 导出 MAT</strong>。</p>
+<h2 id="_1">导出前准备</h2>
+<ol>
+<li>保存 <code>.blend</code>，确认无人机的队形、位置动画和灯光可以正常预览。</li>
+<li>检查 <code>Drones</code> 集合及其子集合，确认需要导出的插件无人机都在当前场景中。</li>
+<li>检查目标帧范围。启用的视频、图片灯效等需要能读取对应素材；使用 Python 自定义函数时，需要先在当前会话中批准执行。</li>
+<li>开启安全检查并按项目要求处理警告。<strong>导出不会替你修复间距、速度或其他运动问题。</strong></li>
+</ol>
+<div class="admonition attention">
+<p class="admonition-title">不是只导出选中的无人机</p>
+<p>导出范围为当前场景 <code>Drones</code> 集合及其子集合中本插件识别的无人机。未选中或隐藏的无人机也会导出；仅选择一部分对象不能缩小导出范围。普通球体或源网格不会因为放进集合就自动成为可导出的无人机。</p>
+</div>
+<h2 id="_2">设置起始帧和结束帧</h2>
+<p><strong>起始帧</strong>和<strong>结束帧（不包含）</strong>使用 Blender 场景时间轴的帧号。起始帧包含在内，结束帧必须大于起始帧。</p>
+<p>例如，场景为 30 fps，希望导出第 1～60 帧：</p>
+<ol>
+<li>将 <strong>起始帧</strong>设为 <strong>1</strong>。</li>
+<li>将 <strong>结束帧（不包含）</strong>设为 <strong>61</strong>。</li>
+<li>核对面板下方显示 <strong>共 60 帧 / 2 秒</strong>。</li>
+</ol>
+<p><a href="../images/quick-start/heart-safety-resolved.png"><img alt="无人机动画侧栏底部的导出 MAT 面板，起始为 1、结束为 61，显示共 60 帧和 2 秒" src="../images/quick-start/heart-safety-resolved.png" /></a></p>
+<p><em>入口在右侧侧栏底部的“导出 MAT”面板，结束帧标注为“不包含”。点击图片可查看原图。</em></p>
+<table>
+<thead>
+<tr>
+<th>30 fps 场景中的设置</th>
+<th>实际包含的场景帧</th>
+<th style="text-align: right;">输出帧数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>起始 1，结束 61</td>
+<td>1～60</td>
+<td style="text-align: right;">60</td>
+</tr>
+<tr>
+<td>起始 10，结束 15</td>
+<td>10～14</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td>起始 40，结束 41</td>
+<td>仅第 40 帧</td>
+<td style="text-align: right;">1</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition note">
+<p class="admonition-title">与灯效结束帧的区别</p>
+<p>灯效面板中的结束帧包含在生效范围内，MAT 面板的结束帧不包含。例如灯效设为第 1～60 帧，导出该完整区间应填写 1 和 61。</p>
+</div>
+<h2 id="_3">场景帧率与导出帧率</h2>
+<p>MAT 固定以 <strong>30 fps</strong> 采样。场景有效帧率不是 30 fps 时，面板会显示警告，导出会按场景时间重新采样，不会直接把每个整数场景帧当成一张输出帧。</p>
+<table>
+<thead>
+<tr>
+<th>场景帧率</th>
+<th>导出起始 / 结束（不包含）</th>
+<th>场景时间长度</th>
+<th>MAT 输出</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>30 fps</td>
+<td>1 / 61</td>
+<td>2 秒</td>
+<td>60 帧，30 fps</td>
+</tr>
+<tr>
+<td>24 fps</td>
+<td>1 / 49</td>
+<td>2 秒</td>
+<td>60 帧，30 fps</td>
+</tr>
+<tr>
+<td>60 fps</td>
+<td>1 / 121</td>
+<td>2 秒</td>
+<td>60 帧，30 fps</td>
+</tr>
+</tbody>
+</table>
+<p>24 fps 的例子会采样第 1、1.8、2.6……等场景时刻；60 fps 的例子则按每 2 个场景帧采样。位置和灯光在同一时刻计算，修改场景帧率后应重新确认动画时长。</p>
+<p>如果指定区间的时长不是 1/30 秒的整数倍，输出帧数会向上取整，播放时长可能略长于原区间，差值小于 1/30 秒。以面板显示的输出帧数与时长为准。</p>
+<div class="admonition tip">
+<p class="admonition-title">制作前确定帧率</p>
+<p>建议在制作动画前设定场景帧率。已经按其他帧率制作的项目可以直接重采样导出，不必为消除警告临时修改场景帧率，否则可能改变动画的实际播放速度。</p>
+</div>
+<h2 id="_4">导出文件</h2>
+<ol>
+<li>在 Blender 界面中打开 <strong>导出 MAT</strong> 面板。</li>
+<li>填好起始帧和结束帧，核对面板给出的输出帧数与时长。</li>
+<li>点击 <strong>导出MAT</strong>，选择文件夹和 <code>.mat</code> 文件名，再执行导出。</li>
+<li>等待完成，检查 Blender 的完成提示是否包含正确的无人机数量、输出帧数和保存位置。</li>
+</ol>
+<p>导出会逐个采样时刻计算位置与灯光，结束后恢复原来的播放头位置。无人机越多、时间越长或灯效越复杂，所需时间和内存越多。</p>
+<div class="admonition warning">
+<p class="admonition-title">包含视频灯效时，需要在 Blender 界面中导出</p>
+<p>当前不支持在后台模式导出有效的视频灯效。先选择视频、捕获投影视角和目标无人机，并确认素材可读。导出范围内存在灯效采样错误时，导出会停止并提示原因。</p>
+</div>
+<p>成功导出后，MAT 保存的是采样好的位置和 RGB 数值，而不是灯效列表、图片或视频引用。要继续编辑队形和灯光，还需要保留 <code>.blend</code> 及其素材。重复导出到同名路径可能替换旧文件，需要保留旧版本时请另取文件名。</p>
+<h2 id="_5">文件中包含什么</h2>
+<p>以下信息供需要核对格式或对接其他程序时参考。一般使用只需核对无人机数、时长、队形和颜色。</p>
+<p>文件采用 <strong>带压缩的 MAT Level 5（MATLAB v7）格式</strong>，包含 7 个 <code>int32</code> 矩阵。设无人机数为 <strong>N</strong>、输出帧数为 <strong>F</strong>：</p>
+<table>
+<thead>
+<tr>
+<th>字段</th>
+<th>尺寸</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x</code>、<code>y</code>、<code>z</code></td>
+<td>各为 N × F</td>
+<td>每架无人机在每个采样时刻的世界坐标；按世界坐标数值乘 100 后取整保存</td>
+</tr>
+<tr>
+<td><code>r</code>、<code>g</code>、<code>b</code></td>
+<td>各为 N × F</td>
+<td>最终叠加后的 RGB 颜色，整数范围 0～255</td>
+</tr>
+<tr>
+<td><code>Qn</code></td>
+<td>N × 1</td>
+<td>本次导出的无人机编号，从 1 到 N</td>
+</tr>
+</tbody>
+</table>
+<p>每一行对应一架无人机，每一列对应一个输出采样时刻。按 <strong>1 Blender 单位 = 1 米</strong>的制作约定，坐标乘 100 后以厘米表示。仅改变单位显示不等于把模型缩放到正确的实际尺寸，应先核对场景世界坐标和比例。</p>
+<p>无人机按名称的自然顺序排列，例如 <code>Drone 2</code> 在 <code>Drone 10</code> 前。<code>Qn</code> 按本次顺序编号，重命名或增删无人机可能改变行顺序，不能将它当作跨文件永久不变的对象标识。</p>
+<p>导出颜色包括 LED / UV 基础颜色和启用的普通、视频灯效的最终结果。手动解除顶点附着的无人机，只要仍在导出范围内且保留插件识别信息，也可以导出自身动画和其他约束计算后的世界位置。</p>
 <h2 id="pattern-studio">在 Pattern Studio 中检查</h2>
-<!-- 待补充 -->
+<ol>
+<li>在 Pattern Studio 中通过其 MAT 导入入口打开刚导出的文件。</li>
+<li>核对无人机数量与 Blender 完成提示一致。</li>
+<li>按 <strong>30 fps</strong> 核对时长，并查看首帧、末帧和中间的关键变化。</li>
+<li>核对队形尺寸、朝向、位置及灯光变化，留意接收软件的坐标系或显示单位设置。</li>
+</ol>
+<p>例如，300 架无人机、30 fps 场景第 1～60 帧的案例，应输出 300 行、60 个采样时刻，播放时长为 2 秒。</p>
+<p>若提示文件未压缩、字段不符或导入失败，先查 <a href="../troubleshooting.html#mat-import">MAT 导入失败</a>。<code>.mat</code> 是文件容器，不同软件可能要求不同字段与单位；当前导出格式不能仅凭扩展名判断为适用于所有 MAT 接收软件。</p>
 
 
 

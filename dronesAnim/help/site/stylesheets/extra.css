@@ -1,0 +1,15 @@
+/* Keep the subdivision reference table within the article width. */
+.md-typeset table:not([class]):has(.subdivision-formula) {
+  width: 100%;
+  min-width: 0;
+}
+
+.md-typeset table:not([class]):has(.subdivision-formula) th,
+.md-typeset table:not([class]):has(.subdivision-formula) td {
+  min-width: 0;
+  padding: 0.65em 0.55em;
+}
+
+.subdivision-formula {
+  white-space: nowrap;
+}

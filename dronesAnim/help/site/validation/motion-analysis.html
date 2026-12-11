@@ -42,6 +42,8 @@
       
     
     
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
     <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -264,7 +266,7 @@
   <span class="md-ellipsis">
     
   
-    建模与附着
+    队形制作
   
 
     
@@ -280,7 +282,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    建模与附着
+    队形制作
   
 
           </label>
@@ -293,14 +295,42 @@
   
   
     <li class="md-nav__item">
-      <a href="../modeling/drone-attachment.html" class="md-nav__link">
+      <a href="../modeling/index.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    无人机附着
+    制作流程
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../modeling/mesh-formation.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    网格队形制作
   
 
     
@@ -328,7 +358,35 @@
   <span class="md-ellipsis">
     
   
-    曲线生成 Mesh
+    曲线队形制作
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../modeling/drone-attachment.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    无人机附着
   
 
     
@@ -466,91 +524,7 @@
   <span class="md-ellipsis">
     
   
-    灯效列表
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../lighting/presets.html" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    内置灯效
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../lighting/video-projection.html" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    视频投影
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../lighting/import-export.html" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    JSON 复用
+    灯效
   
 
     
@@ -747,6 +721,39 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        显示方式与定位
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#png" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        导出图表 PNG
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        与安全检查的数值为什么不同
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -876,6 +883,39 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        显示方式与定位
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#png" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        导出图表 PNG
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        与安全检查的数值为什么不同
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -894,15 +934,71 @@
 
 
 <h1 id="_1">运动分析</h1>
-<p>本页为提纲，详细步骤和截图待补充。</p>
+<p>计算整个场景动画范围内的运动曲线，用来查看速度、加速度和最小间距在哪些时刻变化。分析不会修改或自动优化无人机的轨迹。</p>
+<p>入口：在 3D 视图按 <strong>N</strong>，打开 <strong>无人机动画 → 全局运动分析</strong>。</p>
 <h2 id="_2">选择分析范围</h2>
-<!-- 待补充 -->
-
+<ol>
+<li>在 Blender 时间线设置场景起始帧和结束帧，分析包含两端，例如 <strong>1～60</strong>。</li>
+<li>确认场景帧率正确，速度和加速度会按实际帧率计算。</li>
+<li>确认待分析的无人机位于当前场景的 <code>Drones</code> 集合或其子集合中；分析不按当前选择过滤。</li>
+</ol>
+<p>全局运动分析包含上述集合中的网格对象，不要放入无关的网格模型。其最小间距计算不使用实时安全检查的最低导航高度筛选。</p>
+<div class="admonition note">
+<p class="admonition-title">范围与 MAT 导出的区别</p>
+<p>分析使用场景时间线的起止帧并包含两端；MAT 使用独立面板的范围，结束帧不包含。分析 1～60 帧，对应 MAT 导出 1～61。</p>
+</div>
 <h2 id="_3">计算运动数据</h2>
-<!-- 待补充 -->
-
+<p>点击 <strong>计算全局运动曲线</strong>。同步模式会占用 Blender 等待计算完成，完成后自动尝试打开独立图表窗口。</p>
+<p>数量较多或区间较长时，可勾选 <strong>后台计算</strong>。它基于启动时的场景快照计算，期间可以继续操作，按 <strong>Esc</strong> 可取消。计算开始后再修改场景，不会自动加入本次结果，需要重新计算。</p>
+<p>计算完成后，面板显示缓存的无人机数、帧数、最小间距及对应帧和对象对。若独立窗口没有自动打开，可点击 <strong>打开独立图表窗口</strong>，或使用 <strong>显示 / 关闭8项图表</strong>在当前视图查看。</p>
+<div class="admonition warning">
+<p class="admonition-title">修改动画后重新计算</p>
+<p>图表是已计算的缓存，不会随着顶点、约束或关键帧的修改自动重算。帧率或范围变化会有提示，但不能只依赖该提示判断数据是否仍有效。重新打开工程后也需要再次计算。</p>
+</div>
 <h2 id="_4">查看速度和加速度</h2>
-<!-- 待补充 -->
+<p>图表共有 8 项：</p>
+<table>
+<thead>
+<tr>
+<th>图表</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>vx、vy、vz</td>
+<td>X、Y、Z 方向速度，单位 m/s；正负号表示方向</td>
+</tr>
+<tr>
+<td>ax、ay、az</td>
+<td>X、Y、Z 方向加速度，单位 m/s²；不是三维合加速度大小</td>
+</tr>
+<tr>
+<td>vxy</td>
+<td>水平速度大小，单位 m/s</td>
+</tr>
+<tr>
+<td>distance</td>
+<td>每帧所有参与分析对象之间的最小直线距离，单位 m</td>
+</tr>
+</tbody>
+</table>
+<p>例如下降时 vz 为负，不代表数据错误；比较下降速度上限时需要看其大小。只有一帧无法计算速度，少于三帧不能得到完整加速度数据。</p>
+<p><a href="../images/validation/motion-charts.png"><img alt="升降动画计算后导出的八项运动曲线" src="../images/validation/motion-charts.png" /></a></p>
+<p><em>示例让心形源网格在 60 帧内上升 1 m 再回落，XY 队形不变。Z 方向曲线随动画变化，最小间距保持稳定。点击图片可查看原图。</em></p>
+<h2 id="_5">显示方式与定位</h2>
+<ul>
+<li><strong>包络线</strong>：每个时刻显示全机最小值与最大值，适合先查整体范围。</li>
+<li><strong>全部曲线</strong>：显示每架无人机的曲线，数量较多时画面会更密。</li>
+<li><strong>曲线与包络</strong>：同时查看两者。</li>
+</ul>
+<p>横轴可切换 <strong>帧</strong> 或 <strong>秒</strong>，秒表示从分析起始帧经过的时间。点击图表内的位置可以跳到对应帧；按 <strong>Esc</strong> 退出当前图表查看模式。</p>
+<h2 id="png">导出图表 PNG</h2>
+<p>计算后点击 <strong>导出图表 PNG</strong>，在文件窗口设置宽高与保存位置。导出的图片使用当前曲线模式和横轴单位，便于记录或对比。</p>
+<p>PNG 是分析图，不是位置或灯光数据；需要轨迹与 RGB 数据时使用 <a href="../export/mat.html">导出 MAT</a>。</p>
+<h2 id="_6">与安全检查的数值为什么不同</h2>
+<p>先对齐对象范围、场景帧率及时间范围，再比较。实时安全检查目前只读取 <code>Drones</code> 直接成员，运动分析包含子集合；间距分析还会包含安全检查可能按高度排除的对象。</p>
+<p>两者的速度、加速度也采用不同的差分取样方式，区间端点或变化较快的位置可能存在数值差异。运动曲线用于观察趋势，阈值警告和完整区间排查参见 <a href="safety.html">实时安全检查</a>。</p>
 
 
 
