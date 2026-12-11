@@ -4,6 +4,7 @@ import bpy
 from bpy.types import Panel, UIList
 
 from ..video_projection import video_natural_end, video_source_fps
+from ..manual import draw_help_button
 from .runtime import state_for, trust_store
 
 
@@ -112,7 +113,10 @@ class DroneAnimLightEffectsPanel(Panel):
         box.prop(effect, "fade_out_duration", text="淡出帧数")
         box = layout.box()
         if effect.type == "VIDEO":
-            box.label(text="颜色来源：视频投影")
+            header = box.row(align=True)
+            header.use_property_split = False
+            header.label(text="颜色来源：视频投影")
+            draw_help_button(header, "VIDEO")
             video_controls(box, effect)
         else:
             box.prop(effect, "procedural_type", text="颜色来源")

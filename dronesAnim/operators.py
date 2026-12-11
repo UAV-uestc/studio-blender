@@ -7,7 +7,7 @@ from bpy_extras.io_utils import ExportHelper
 
 from .drones import create_drone, create_drone_mesh, drone_names, get_drone_collection
 from .mat_export import export_mat
-from .manual import open_manual
+from .manual import draw_help_button, open_manual
 from .sampling import pattern_studio_sampling_plan
 
 __all__ = ()
@@ -263,6 +263,9 @@ class DroneAnimPanel(Panel):
     bl_region_type = "UI"
     bl_category = "无人机动画"
 
+    def draw_header_preset(self, context):
+        draw_help_button(self.layout, "QUICK_START")
+
     def draw(self, context: Context) -> None:
         layout = self.layout
         props = context.scene.drones_anim_panel
@@ -300,6 +303,9 @@ class DroneAnimMATExportPanel(Panel):
     bl_region_type = "UI"
     bl_category = "无人机动画"
     bl_order = 10
+
+    def draw_header_preset(self, context):
+        draw_help_button(self.layout, "MAT")
 
     def draw(self, context: Context) -> None:
         layout = self.layout

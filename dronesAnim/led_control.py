@@ -21,6 +21,7 @@ from bpy.props import (
 from bpy.types import Image, Object, Operator, Panel, PropertyGroup, Scene, Texture
 
 from .led_animation import edit_base_colors, get_drones, insert_color, update_emission
+from .manual import draw_help_button
 from .video_projection import (
     clear_video_frame,
     ensure_video_source_fps,
@@ -443,6 +444,9 @@ class DroneAnimLEDControlPanel(Panel):
     bl_region_type = "UI"
     bl_category = "灯光控制"
 
+    def draw_header_preset(self, context):
+        draw_help_button(self.layout, "LED")
+
     def draw(self, context):
         props = context.scene.drones_anim_led
         layout = self.layout
@@ -482,7 +486,10 @@ class DroneAnimLEDControlPanel(Panel):
                 operator.secondary_color = props.secondary_color
 
         box = layout.box()
-        box.label(text="UV 纹理采样", icon="TEXTURE")
+        header = box.row(align=True)
+        header.use_property_split = False
+        header.label(text="UV 纹理采样", icon="TEXTURE")
+        draw_help_button(header, "UV")
         box.template_ID(props, "uv_image", open="image.open")
         box.prop(props, "uv_map")
         frame = context.scene.frame_current + context.scene.frame_subframe

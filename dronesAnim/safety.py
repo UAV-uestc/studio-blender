@@ -16,6 +16,7 @@ from bpy.props import (
 from bpy.types import Operator, Panel, PropertyGroup, Scene
 
 from .safety_math import Limits, Result, Snapshot, evaluate_frame, warning_messages
+from .manual import draw_help_button
 
 
 @dataclass
@@ -310,6 +311,9 @@ class DroneAnimSafetyPanel(Panel):
 
     def draw_header(self, context):
         self.layout.prop(context.scene.drones_anim_safety, "enabled", text="")
+
+    def draw_header_preset(self, context):
+        draw_help_button(self.layout, "SAFETY")
 
     def draw(self, context):
         props = context.scene.drones_anim_safety

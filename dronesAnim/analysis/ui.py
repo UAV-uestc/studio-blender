@@ -11,6 +11,7 @@ from bpy.types import Operator, Panel, PropertyGroup, Scene
 from bpy_extras.io_utils import ExportHelper
 
 from .job import AnalysisJob
+from ..manual import draw_help_button
 from .sampling import calculate_motion
 from . import plot
 
@@ -405,6 +406,9 @@ class DroneMotionAnalysisPanel(Panel):
     bl_space_type = "VIEW_3D"
     bl_region_type = "UI"
     bl_category = "无人机动画"
+
+    def draw_header_preset(self, context):
+        draw_help_button(self.layout, "ANALYSIS")
 
     def draw(self, context):
         """Draw analysis controls, progress and cached result details."""
