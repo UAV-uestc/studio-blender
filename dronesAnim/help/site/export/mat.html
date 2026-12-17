@@ -1038,7 +1038,7 @@
 <p>成功导出后，MAT 保存的是采样好的位置和 RGB 数值，而不是灯效列表、图片或视频引用。要继续编辑队形和灯光，还需要保留 <code>.blend</code> 及其素材。重复导出到同名路径可能替换旧文件，需要保留旧版本时请另取文件名。</p>
 <h2 id="_5">文件中包含什么</h2>
 <p>以下信息供需要核对格式或对接其他程序时参考。一般使用只需核对无人机数、时长、队形和颜色。</p>
-<p>文件采用 <strong>带压缩的 MAT Level 5（MATLAB v7）格式</strong>，包含 7 个 <code>int32</code> 矩阵。设无人机数为 <strong>N</strong>、输出帧数为 <strong>F</strong>：</p>
+<p>文件采用 <strong>带压缩的 MAT Level 5（MATLAB v7）格式</strong>，包含 7 个矩阵（XYZ 为 float32，其余为 int32）。设无人机数为 <strong>N</strong>、输出帧数为 <strong>F</strong>：</p>
 <table>
 <thead>
 <tr>
@@ -1051,7 +1051,7 @@
 <tr>
 <td><code>x</code>、<code>y</code>、<code>z</code></td>
 <td>各为 N × F</td>
-<td>每架无人机在每个采样时刻的世界坐标；按世界坐标数值乘 100 后取整保存</td>
+<td>每架无人机在每个采样时刻的世界坐标；按米直接保存为 float32</td>
 </tr>
 <tr>
 <td><code>r</code>、<code>g</code>、<code>b</code></td>
@@ -1065,7 +1065,7 @@
 </tr>
 </tbody>
 </table>
-<p>每一行对应一架无人机，每一列对应一个输出采样时刻。按 <strong>1 Blender 单位 = 1 米</strong>的制作约定，坐标乘 100 后以厘米表示。仅改变单位显示不等于把模型缩放到正确的实际尺寸，应先核对场景世界坐标和比例。</p>
+<p>每一行对应一架无人机，每一列对应一个输出采样时刻。按 <strong>1 Blender 单位 = 1 米</strong>的制作约定，直接写入米制坐标，不做十进制舍入。仅改变单位显示不等于把模型缩放到正确的实际尺寸，应先核对场景世界坐标和比例。</p>
 <p>无人机按名称的自然顺序排列，例如 <code>Drone 2</code> 在 <code>Drone 10</code> 前。<code>Qn</code> 按本次顺序编号，重命名或增删无人机可能改变行顺序，不能将它当作跨文件永久不变的对象标识。</p>
 <p>导出颜色包括 LED / UV 基础颜色和启用的普通、视频灯效的最终结果。手动解除顶点附着的无人机，只要仍在导出范围内且保留插件识别信息，也可以导出自身动画和其他约束计算后的世界位置。</p>
 <h2 id="pattern-studio">在 Pattern Studio 中检查</h2>

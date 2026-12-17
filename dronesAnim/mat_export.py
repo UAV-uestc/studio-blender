@@ -24,7 +24,7 @@ def _element(data_type, data):
 
 
 def write_mat(stream, rows, columns, samples):
-    """Write little-endian, zlib-compressed Level 5 int32 matrices (MAT v7)."""
+    """Write little-endian, zlib-compressed MAT v7 matrices for show format v2.1."""
     count = rows * columns
     if rows <= 0 or columns <= 0:
         raise ValueError("无人机数量和帧数必须大于零")
@@ -34,8 +34,11 @@ def write_mat(stream, rows, columns, samples):
         raise ValueError("坐标或颜色矩阵尺寸不一致")
     if rows > 0x7FFFFFFF or columns > 0x7FFFFFFF or count * 4 + 72 >= 2**31:
         raise ValueError("矩阵过大，超出当前 MAT 格式限制")
-    if any(values.typecode != "i" or values.itemsize != 4 for values in samples.values()):
-        raise ValueError("坐标和颜色必须使用四字节 int32 数组")
+    if any(
+        values.typecode != ("f" if name in "xyz" else "i") or values.itemsize != 4
+        for name, values in samples.items()
+    ):
+        raise ValueError("坐标必须为 float32（米），颜色必须为 int32")
     if any(value < 0 or value > 255 for name in "rgb" for value in samples[name]):
         raise ValueError("颜色必须为 0–255 整数")
 
@@ -50,8 +53,10 @@ def write_mat(stream, rows, columns, samples):
         is_index = name == "Qn"
         matrix_columns = 1 if is_index else columns
         matrix_count = rows * matrix_columns
+        # MAT array class and payload type: mxSINGLE/miSINGLE or mxINT32/miINT32.
+        matrix_class, storage_type = (7, 7) if name in "xyz" else (12, 5)
         metadata = (
-            _element(6, struct.pack("<II", 12, 0))                # [Class:4B] [Reserved:4B]; int32=12
+            _element(6, struct.pack("<II", matrix_class, 0))
             + _element(5, struct.pack("<ii", rows, matrix_columns)) # [Rows:4B] [Columns:4B]
             + _element(1, name.encode("ascii"))                   # [Name:1-2B] [Padding:6-7B]
         )
@@ -66,7 +71,7 @@ def write_mat(stream, rows, columns, samples):
 
         compress(struct.pack("<II", 14, len(metadata) + 8 + byte_count + padding))
         compress(metadata)
-        compress(struct.pack("<II", 5, byte_count))  # [Storage type:4B] [Data size:4B]; int32=5
+        compress(struct.pack("<II", storage_type, byte_count))
         if is_index:
             # One index per drone, in the same order as coordinate rows.
             for start in range(0, rows, 8192):
@@ -129,7 +134,7 @@ def _sample_drones(context, drones, plan):
     from .light_effects.runtime import final_colors
 
     scene = context.scene
-    samples = {name: array("i") for name in "xyzrgb"}
+    samples = {name: array("f" if name in "xyz" else "i") for name in "xyzrgb"}
     original_frame, original_subframe = scene.frame_current, scene.frame_subframe
     previous_scanning = safety._scanning
     try:
@@ -145,7 +150,10 @@ def _sample_drones(context, drones, plan):
             for drone in drones:
                 evaluated = drone.evaluated_get(depsgraph)
                 for axis, value in zip("xyz", evaluated.matrix_world.translation):
-                    samples[axis].append(_rounded_int32(value, 100, f"{drone.name} / 帧 {frame:g} / {axis}"))
+                    # One world unit is one metre in the show coordinate system.
+                    if not isfinite(value):
+                        raise ValueError(f"{drone.name} / 帧 {frame:g} / {axis}: 坐标不是有限数")
+                    samples[axis].append(value)
                 for channel, value in zip("rgb", final_by_id[drone.as_pointer()]):
                     label = f"{drone.name} / 帧 {frame:g} / {channel}"
                     if not isfinite(value):
